@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/E-commerce/static/css/main.ab65f3e6.css",
+    "main.js": "/E-commerce/static/js/main.4dafe254.js",
+    "static/media/vr-headset.jpeg": "/E-commerce/static/media/vr-headset.a88d7cf2cdb57a654796.jpeg",
+    "static/media/speaker.jpg": "/E-commerce/static/media/speaker.e1f61d28579307a5dbc9.jpg",
+    "static/media/laptop.jpg": "/E-commerce/static/media/laptop.747292190fa7233f3278.jpg",
+    "static/media/tablet.jpg": "/E-commerce/static/media/tablet.c1a16fb686887f821c75.jpg",
+    "static/media/drone.jpg": "/E-commerce/static/media/drone.4fea0926e07204ebb0eb.jpg",
+    "static/media/headphones.jpg": "/E-commerce/static/media/headphones.9c9f88326903d1f097aa.jpg",
+    "static/media/smart watch.jpg": "/E-commerce/static/media/smart watch.bfc89728ab3ccf945606.jpg",
+    "static/media/ear buds.jpg": "/E-commerce/static/media/ear buds.7fc6dda62872968643ed.jpg",
+    "static/media/iphone.jpg": "/E-commerce/static/media/iphone.c790828b6145ced2bffe.jpg",
+    "index.html": "/E-commerce/index.html",
+    "main.ab65f3e6.css.map": "/E-commerce/static/css/main.ab65f3e6.css.map",
+    "main.4dafe254.js.map": "/E-commerce/static/js/main.4dafe254.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab65f3e6.css",
+    "static/js/main.4dafe254.js"
+  ]
+}
